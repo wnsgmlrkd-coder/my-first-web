@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>images</title>
+</head>
+<body>
+     <header>
+        <h1>2학년 1반 IT 뉴스</h1>
+    </header>
+    <nav>
+        <a href="#">학교소식</a>\<a href="#">급식표</a>\<a href="#"오늘의 날씨></a>
+    </nav>
+    <main>
+        <article>
+            <h2>드디어 웹 앱 개발 수업 시작!</h2>
+            <p>정보통신실에서 열기가 뜨겁습니다...</p>
+        </article>
+    </main>
+    <footer>
+        <p>&copy; 2026 우리 반 뉴스래터</p>
+    </footer>
+</body>
+</html>
